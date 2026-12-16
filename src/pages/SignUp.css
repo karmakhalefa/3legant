@@ -1,0 +1,196 @@
+
+.signup {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+.signup-visual {
+  background: #f3f5f7;
+  padding: 16px 24px 0;
+  text-align: center;
+}
+
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #141718;
+}
+
+.signup-visual img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 16px auto 0;
+}
+
+.signup-form-wrap {
+  padding: 24px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 456px;
+  margin: 0 auto;
+}
+
+.signup-form h1 {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 34px;
+  font-weight: 500;
+  color: #141718;
+}
+
+.signup-form p {
+  margin: -12px 0 0;
+  font-size: 12px;
+  color: #6c7275;
+}
+
+.signup-form a {
+  color: #38cb89;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* الحقول */
+.signup-form input:not([type="checkbox"]) {
+  width: 100%;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-bottom: 1px solid #e8ecef;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.signup-form input::placeholder {
+  color: #6c7275;
+}
+
+.signup-form input:focus {
+  border-bottom-color: #141718;
+}
+
+/* حقل الباسورد وزرار الإظهار */
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 48px;
+}
+
+.password-field button {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: none;
+  background: none;
+  font-size: 12px;
+  color: #6c7275;
+  cursor: pointer;
+}
+
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.signup-form .forgot-link {
+  color: #141718;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-form .forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* الـ Checkbox */
+.signup-form label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #6c7275;
+}
+
+.signup-form label strong {
+  color: #141718;
+}
+
+.signup-form input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #141718;
+}
+
+/* زرار الإرسال */
+.signup-form button[type="submit"] {
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: #141718;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.signup-form button[type="submit"]:hover {
+  background: #343839;
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 1024px) {
+  .signup {
+    flex-direction: row;
+  }
+
+  .signup-visual {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 24px;
+  }
+
+  .signup-visual img {
+    max-width: 520px;
+    margin: auto;
+  }
+
+  .signup-form-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+  }
+
+  .signup-form {
+    width: 100%;
+  }
+
+  .signup-form h1 {
+    font-size: 40px;
+  }
+}
